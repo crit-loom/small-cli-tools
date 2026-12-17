@@ -1,0 +1,8 @@
+# small-cli-tools (crit-loom) local ignores
+Thumbs.db
+build/
+*.swo
+tmp/
+__pycache__/
+.venv/
+*.pyc
